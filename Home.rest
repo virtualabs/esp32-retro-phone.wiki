@@ -21,7 +21,7 @@ Modification de l'entrée microphone pour accepter un micro externe
 
 Dans la conception d'origine de la *board* Esp32-Lyrat-Mini version 1.2, il n'y a pas de moyen prévu pour connecter un microphone externe. Pour ce faire, il faut apporter quelques modifications au schéma électronique de celle-ci:
 
-
+.. image:: doc/photos/esp32-mic-hack-schematic.png?raw=true
 
 
 Soudure des fils du haut-parleur
