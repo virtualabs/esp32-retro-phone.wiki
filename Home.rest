@@ -29,5 +29,14 @@ Modification pour alimenter la carte avec un seul câble USB
 Modification du combiné du téléphone
 ====================================
 
+Retrait du microphone d'origine
+-------------------------------
+
+Installation d'un module MAX9814
+--------------------------------
+
+Connexion à la platine
+----------------------
+
 
 
