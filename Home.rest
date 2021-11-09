@@ -5,4 +5,11 @@ Conversion de deux téléphones S63 en interphones WiFi
 Préparation du téléphone
 ========================
 
+Modification de la carte ESP32-Lyrat-Mini
+=========================================
+
+Modification du combiné du téléphone
+====================================
+
+
 
