@@ -20,12 +20,22 @@ Dans la conception d'origine de la *board* Esp32-Lyrat-Mini version 1.2, il n'y 
 
 <img src="https://github.com/virtualabs/esp32-retro-phone/blob/main/doc/photos/esp32-mic-hack-schematic.png" width="500px">
 
+Ce qui se traduit par les modifications suivantes sur la carte Esp32-Lyrat-Mini:
 
+<img src="https://github.com/virtualabs/esp32-retro-phone/blob/main/doc/photos/esp32-lyrat-mini-phone-hack.png" width="500px">
 
-### Soudure des fils du haut-parleur
+Et bien sûr, il faut dessouder le microphone electret présent sur la carte !
 
 
 ### Modification pour alimenter la carte avec un seul câble USB
+
+
+
+### Soudure des fils du haut-parleur
+
+Le haut-parleur est connecté d'une part à une des broches du connecteur de sortie (+), et d'autre part à la masse. De cette façon, nous n'auront besoin que d'un seul fil pour le signal audio à envoyer au haut-parleur, avec toutefois une perte en amplitude du signal. 
+
+**TODO**: insérer une photo
 
 
 Modification du combiné du téléphone
@@ -34,7 +44,8 @@ Modification du combiné du téléphone
 ### Retrait du microphone d'origine
 
 
-### Installation d'un module MAX9814
+
+### Installation d'un module MAX9814
 
 
 ### Connexion à la platine
