@@ -29,6 +29,9 @@ Et bien sûr, il faut dessouder le microphone electret présent sur la carte !
 
 ### Modification pour alimenter la carte avec un seul câble USB
 
+Le design de la carte n'est pas prévu pour que cette dernière puisse être alimentée avec un seul câble USB (connecté au connecteur femelle USB POWER 1). Pour que cela soit possible, il faut *booster* légèrement le condensateur relié à la borne *EN* du module ESP32 avec un condensateur de 100uF (minimum requis, idéalement 220uF). Ce condensateur doit être soudé entre les broches *GND* et *EN*, comme indiqué ci-dessous:
+
+<img src="https://github.com/virtualabs/esp32-retro-phone/blob/main/doc/photos/esp32-lyrat-mini-reset-hack.png" width="500px">
 
 
 ### Soudure des fils du haut-parleur
